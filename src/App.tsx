@@ -323,15 +323,6 @@ export default function App() {
             })}
           </nav>
 
-          <div className="shrink-0">
-            <button
-              type="button"
-              onClick={handleAuthAction}
-              className="rounded bg-slate-900 px-4 py-2 text-xs font-semibold text-white hover:bg-slate-800 dark:bg-slate-100 dark:text-slate-900 dark:hover:bg-white whitespace-nowrap shrink-0"
-            >
-              {user ? `Sign Out` : 'Sign In'}
-            </button>
-          </div>
         </div>
 
         <nav
