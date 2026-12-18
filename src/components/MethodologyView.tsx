@@ -39,7 +39,7 @@ export const MethodologyView: React.FC = () => {
           Verification Architecture, Calibration & Accuracy Methodology
         </h2>
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-600 dark:text-slate-300">
-          GraphoVerify combines deterministic computer-vision preprocessing and morphological feature
+          Graphy Verify combines deterministic computer-vision preprocessing and morphological feature
           extraction with writer-independent multimodal deep-vision analysis. No system can guarantee
           100% authorship certainty; every verification score is calibrated against an abstention band
           so degraded or ambiguous evidence returns INCONCLUSIVE rather than forcing an unreliable guess.
