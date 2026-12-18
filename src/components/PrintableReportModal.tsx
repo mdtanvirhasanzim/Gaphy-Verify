@@ -200,7 +200,7 @@ export const PrintableReportModal: React.FC<PrintableReportModalProps> = ({
             <div className="flex items-start justify-between gap-6">
               <div>
                 <div className="font-display text-2xl font-bold tracking-tight text-slate-900">
-                  GraphoVerify
+                  Graphy Verify
                 </div>
                 <div className="mt-0.5 text-xs font-semibold tracking-wider text-slate-600 uppercase">
                   Forensic Handwriting Comparison &amp; Verification Report
@@ -684,7 +684,7 @@ export const PrintableReportModal: React.FC<PrintableReportModalProps> = ({
 
           {/* Footer */}
           <footer className="print-avoid-break mt-3 flex items-center justify-between border-t border-slate-200 pt-1.5 font-mono text-[8.5px] text-slate-500">
-            <span>GraphoVerify Forensic Report · {refId}</span>
+            <span>Graphy Verify Forensic Report · {refId}</span>
             <span>Calibrated index — not a guaranteed probability of authorship</span>
           </footer>
         </article>
