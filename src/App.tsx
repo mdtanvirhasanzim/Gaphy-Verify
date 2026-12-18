@@ -288,7 +288,7 @@ export default function App() {
             }}
             className="font-display text-lg font-bold tracking-tight text-slate-900 dark:text-white whitespace-nowrap shrink-0"
           >
-            GraphoVerify
+            Graphy Verify
           </a>
 
           <nav
