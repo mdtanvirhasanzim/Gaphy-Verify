@@ -1,5 +1,5 @@
 {
-  "name": "GraphoVerify — Forensic Handwriting Verification",
+  "name": "Graphy Verify — Forensic Handwriting Verification",
   "description": "AI-powered handwriting comparison and verification workstation combining computer vision preprocessing, morphological feature extraction, and multimodal deep-vision analysis.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
