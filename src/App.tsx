@@ -300,7 +300,6 @@ export default function App() {
                 ['workspace', 'Workspace'],
                 ['comparison', 'Comparison'],
                 ['methodology', 'Methodology'],
-                ['archive', 'Archive'],
               ] as Array<[AppTab, string]>
             ).map(([tabId, label]) => {
               const disabled = tabId === 'comparison' && !report;
@@ -334,7 +333,6 @@ export default function App() {
               ['workspace', 'Workspace'],
               ['comparison', 'Comparison'],
               ['methodology', 'Methodology'],
-              ['archive', 'Archive'],
             ] as Array<[AppTab, string]>
           ).map(([tabId, label]) => {
             const disabled = tabId === 'comparison' && !report;
