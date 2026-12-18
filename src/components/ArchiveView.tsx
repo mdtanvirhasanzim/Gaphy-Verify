@@ -1,5 +1,5 @@
 import React from 'react';
-import { Trash2, ShieldOff, FolderOpen, Lock } from 'lucide-react';
+import { Trash2, ShieldOff, FolderOpen } from 'lucide-react';
 import type { SavedCaseSummary } from '../types/verification.ts';
 
 interface ArchiveViewProps {
@@ -31,24 +31,13 @@ export const ArchiveView: React.FC<ArchiveViewProps> = ({
         className="flex flex-col items-center justify-center rounded-lg border border-slate-200 bg-white px-6 py-16 text-center dark:border-slate-800 dark:bg-[#111827]"
         data-testid="archive-signin-prompt"
       >
-        <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-lg border border-slate-200 bg-slate-50 text-slate-600 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-300">
-          <Lock className="h-5 w-5" />
-        </div>
         <h2 className="text-lg font-semibold text-slate-900 dark:text-slate-100">
-          Private PostgreSQL Case Archive
+          Archive Unavailable
         </h2>
         <p className="mt-2 max-w-md text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-          Verification cases and stored handwriting samples are isolated per authenticated user and
-          never exposed publicly. Sign in with Google to view, manage, or permanently delete saved
-          records.
+          Saved case archives are currently available only to authenticated users. You can continue
+          using the handwriting comparison workspace without signing in.
         </p>
-        <button
-          type="button"
-          onClick={onSignIn}
-          className="mt-5 rounded bg-cyan-600 px-5 py-2.5 text-xs font-semibold text-white hover:bg-cyan-700 whitespace-nowrap"
-        >
-          Sign In with Google
-        </button>
       </section>
     );
   }
